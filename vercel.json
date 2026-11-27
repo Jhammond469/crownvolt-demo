@@ -1,13 +1,26 @@
 {
   "rewrites": [
-    { "source": "/card", "destination": "/card.html" }
+    {
+      "source": "/card",
+      "destination": "/card.html"
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/services/:slug.html"
+    }
   ],
   "headers": [
     {
       "source": "/lucas.vcf",
       "headers": [
-        { "key": "Content-Type", "value": "text/vcard; charset=utf-8" },
-        { "key": "Content-Disposition", "value": "inline; filename=\"Lucas Anticevic - CrownVolt.vcf\"" }
+        {
+          "key": "Content-Type",
+          "value": "text/vcard; charset=utf-8"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Lucas Anticevic - CrownVolt.vcf\""
+        }
       ]
     }
   ]
